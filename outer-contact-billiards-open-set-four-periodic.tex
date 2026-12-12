@@ -1,0 +1,338 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\RP}{\mathbb{RP}}
+\newcommand{\C}{\mathbb C}
+\newcommand{\R}{\mathbb R}
+\newcommand{\T}{\mathcal T}
+
+\title{An open set of periodic orbits for an outer contact billiard}
+\author{Yitzchak Shmalo\thanks{Einstein Institute of Mathematics and the Rachel and Selim Benin School of Computer
+Science and Engineering, The Hebrew University of Jerusalem, Jerusalem, Israel. Research done in partnership with Axia
+(BRAG Research Partnership).}}
+\date{December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Outer contact billiards, introduced by Ch\'avez C\'aliz and Jackman, form a correspondence on real projective space
+defined by a hypersurface, its characteristic lines and harmonic conjugation. They asked, as an analogue of Ivrii's
+conjecture, whether the set of periodic orbits always has measure zero. We construct a smooth closed connected embedded
+surface in $\RP^3$ for which a nonempty open set of points are starting points of periodic orbits of least period four.
+The orbits have four distinct vertices that do not lie in a projective plane, they never return along the step just
+taken, and each of their steps is a regular step of the correspondence. The surface agrees with two Clifford tori near
+these orbits. The correspondence there is branched, and each orbit crosses each torus once in each direction, using two
+rotation branches that commute.
+\end{abstract}
+
+\section{Introduction}
+
+Let $V=\R^4$ with the symplectic form $\omega=dx\wedge dy+du\wedge dv$. The projective space $\RP^3=\mathbb PV$
+carries the contact structure whose plane at a point $[Z]$ is the image of the symplectic complement of $Z$. Ch\'avez
+C\'aliz and Jackman \cite{CJ} defined outer contact billiards as follows. For a point $q$ of a hypersurface
+$\Sigma\subset\RP^3$, the tangent plane $T_q\Sigma$ is the contact plane of exactly one point $q'$, and when $q'\ne q$ the
+\emph{characteristic line} at $q$ is the line through $q$ and $q'$ \cite[Definition~2.2]{CJ}. Two points $Z,Z'$ are in
+\emph{outer contact billiard correspondence} over $\Sigma$ if, for some $q\in\Sigma$, the line through $Z$ and $Z'$ is the
+characteristic line at $q$ and $Z,Z'$ are harmonic conjugates with respect to $q,q'$ \cite[Definition~2.3]{CJ}. An orbit
+is a sequence $(Z_j)_{j\in\mathbb Z}$ whose consecutive pairs are in correspondence, and it is periodic if
+$Z_{j+k}=Z_j$ for some $k\ge1$ and all $j$ \cite[Definition~2.4]{CJ}. For a general table the correspondence is
+multivalued. Through a point of the domain of a quadratic table pass at most two characteristic lines, one for each
+direction, while for a table of degree $d$ typically $d(d-1)$ characteristic lines pass through a given point, so that the
+dynamics is branched \cite[Section~6 and Remark~18]{CJ}.
+
+Among the questions of \cite[Section~6]{CJ}, Question~10 poses the analogues of two conjectures on Euclidean
+billiards. Its first part, after Ivrii \cite{Iv}, asks:
+\emph{does the set of periodic contact billiard orbits have measure zero?} For the Clifford tori
+$\{|z|^2=c|w|^2\}$ there are no periodic orbits at all for almost every $c$ \cite[Proposition~3.1]{CJ}, and among
+quadratic tables only one Clifford torus has nondegenerate orbits of period four, which fill an invariant torus
+\cite[Proposition~4.2]{CJ}. For tables whose correspondence branches, and with orbits in the sense of
+\cite[Definition~2.4]{CJ}, the answer is negative, even when orbits that return along the step just taken are
+excluded.
+
+\begin{theorem}\label{thm:main}
+There is a smooth closed connected embedded surface $\Sigma\subset\RP^3$ and a nonempty open set $U_0\subset\RP^3$ such
+that every $x\in U_0$ is the first point $Z_0$ of a periodic orbit $(Z_j)$ of the outer contact billiard correspondence
+over $\Sigma$ with the following properties: $Z_0,Z_1,Z_2,Z_3$ are distinct, $Z_{j+4}=Z_j$, the four points do not lie
+in a projective plane, and each step $(Z_j,Z_{j+1})$ is regular in the sense of Definition~\ref{def:regular}. In
+particular $U_0$ has positive measure for every smooth positive density on $\RP^3$.
+\end{theorem}
+
+Since $Z_{j+2}\ne Z_j$, the orbits never return along the step just taken. Under \cite[Definition~2.4]{CJ} alone every
+pair $Z,Z'$ in correspondence gives the orbit $Z,Z',Z,Z',\dots$ of period two; orbits of this kind are excluded here.
+On a quadratic table an orbit that never returns along the step just taken iterates one rotation, and the orbits of
+period four of \cite[Proposition~4.2]{CJ} are of this kind. The construction uses two Clifford tori $\T_a,\T_b$ with $a\ne b$. Each carries a rotation branch
+$F_a$, $F_b$ of the correspondence on a common open set, and the two branches commute, so the orbit
+$x,\ F_ax,\ F_bF_ax,\ F_bx$ closes after four steps. The surface is obtained by joining the two tori by a tube placed
+away from all the characteristic lines used by these orbits. The orbit uses $\T_a$ in its first and third steps, once in each direction, and $\T_b$ in its second and fourth
+steps, also once in each direction.
+
+\section{The branches of a Clifford torus}
+
+Identify $V$ with $\C^2$ through $(x,y,u,v)\mapsto(z,w)=(x+iy,u+iv)$, so that $\omega(Z,Z')=\operatorname{Im}(\overline z
+z'+\overline ww')$ for $Z=(z,w)$, $Z'=(z',w')$. Write $[Z]\in\RP^3$ for the class of $Z\ne0$ under nonzero real scalars. On
+the open set $\{zw\ne0\}$ put $r([z:w])=|z|^2/|w|^2$, and for $c>0$ let $\T_c=\{r=c\}$; this is the table
+$\Sigma_c$ of \cite[Section~3.1]{CJ}.
+
+\begin{lemma}\label{lem:line}
+Let $0<c<1$ and let $Q=(\zeta,\eta)$ represent a point of $\T_c$. A representative of the point $q'$ for $q=[Q]$ is
+$P=(i\zeta,-ic\eta)$, the points $[Q]$ and $[P]$ are distinct, and the characteristic line at $[Q]$ consists of the
+points $[sQ+tP]$, $[s:t]\in\RP^1$. Along this line
+\[
+ r([Q+tP])=R_c(t)=c\,\frac{1+t^2}{1+c^2t^2},
+\]
+which increases strictly with $t^2$ from $c$ at $t=0$ to $1/c$ at $t=\infty$. For $t\ne0$ the points $[Q+tP]$ and
+$[Q-tP]$ are harmonic conjugates with respect to $[Q]$ and $[P]$. Both coordinates of $sQ+tP$ are nonzero for
+$(s,t)\ne(0,0)$.
+\end{lemma}
+
+\begin{proof}
+For $H_c(z,w)=|z|^2-c|w|^2$ and $Y=(y_1,y_2)$ we have $\omega(Y,P)=\operatorname{Re}(\overline{y_1}\zeta-c\,\overline{y_2}\eta)=\tfrac12
+dH_c(Q)[Y]$, so the symplectic complement of $P$ is the tangent space of the cone $\{H_c=0\}$ at $Q$, that is, $T_{[Q]}\T_c$
+is the contact plane at $[P]$; this is \cite[Proposition~2.1]{CJ} for this table. Since $\zeta\eta\ne0$, $P$ is not a
+real multiple of $Q$. The coordinates of $sQ+tP$ are $(s+it)\zeta$ and $(s-ict)\eta$, which gives the formula for $R_c$
+and shows that they do not vanish. The derivative of $R_c$ in $t^2$ is $c(1-c^2)/(1+c^2t^2)^2>0$. In the coordinate $t$
+on the line, the four points have coordinates $t,-t,0,\infty$, whose cross-ratio is $-1$.
+\end{proof}
+
+For $c<r<1/c$ put $t_c(r)=\sqrt{(r-c)/(c(1-cr))}$, the positive solution of $R_c(t)=r$. Given $Z=(z,w)$ with $r([Z])=r$,
+the vector
+\[
+ Q_c(Z)=\Big(\frac{z}{1+it_c(r)},\ \frac{w}{1-ict_c(r)}\Big)
+\]
+has ratio $c$, and with $P$ as in Lemma~\ref{lem:line} we get $Z=Q_c(Z)+t_c(r)P$. The other endpoint $Q_c(Z)-t_c(r)P$
+defines
+\[
+ F_c([z:w])=\Big[\frac{1-it_c(r)}{1+it_c(r)}\,z:\ \frac{1+ict_c(r)}{1-ict_c(r)}\,w\Big],\qquad r=r([z:w]).
+\]
+The two multipliers have modulus $1$, so $F_c$ preserves $r$, and $F_c$ is a diffeomorphism of $\{c<r<1/c\}$ whose
+inverse has the conjugate multipliers. Write the multipliers as $e^{i\alpha_c}$ and $e^{i\beta_c}$, with
+$\alpha_c=-2\arctan t_c(r)$ and $\beta_c=2\arctan(ct_c(r))$.
+
+\begin{lemma}\label{lem:partners}
+Let $0<c<1$ and $c<r([Z])<1/c$. The points in correspondence with $[Z]$ over $\T_c$ are exactly $F_c[Z]$ and
+$F_c^{-1}[Z]$.
+\end{lemma}
+
+\begin{proof}
+By Lemma~\ref{lem:line}, $[Z]$ lies on the characteristic line at $[Q]\in\T_c$ exactly when $Z$ is a real multiple of
+$Q+tP$ with $R_c(t)=r([Z])$, that is $t=\pm t_c(r)$, and $Q$ is then determined by $Z$ and the sign, by dividing the two
+coordinates by $1+it$ and $1-ict$. The sign $+$ gives the partner $F_c[Z]$ and the sign $-$ gives $F_c^{-1}[Z]$, by the
+harmonic statement of Lemma~\ref{lem:line}.
+\end{proof}
+
+\begin{definition}\label{def:regular}
+A pair $(Z,Z')$ in correspondence over $\Sigma$ is a \emph{regular step} if there are neighbourhoods $N\ni Z$ and $N'\ni
+Z'$ and a diffeomorphism $G:N\to G(N)\subset N'$ such that the pairs in correspondence in $N\times N'$ are exactly the
+pairs $(Y,G(Y))$, $Y\in N$, and $G(N)$ is open.
+\end{definition}
+
+\section{Four-periodic orbits on two tori}
+
+Fix $a=\frac12$, $b=\frac13$ and $U=\{1<r<2\}\subset\RP^3$. Then $U$ lies in $\{c<r<1/c\}$ for $c=a$ and $c=b$, so
+$F_a$, $F_b$ and their inverses are defined on $U$ and preserve it.
+
+\begin{lemma}\label{lem:cycle}
+For $x\in U$ put $x_0=x$, $x_1=F_ax$, $x_2=F_bF_ax$ and $x_3=F_bx$. Then $(x_0,x_1)$ and $(x_2,x_3)$ are in
+correspondence over $\T_a$, $(x_1,x_2)$ and $(x_3,x_0)$ are in correspondence over $\T_b$, the four points are distinct,
+and they do not lie in a projective plane. Moreover the four points $F_a^{\pm1}x$, $F_b^{\pm1}x$ are distinct.
+\end{lemma}
+
+\begin{proof}
+The maps $F_a$ and $F_b$ multiply the two coordinates by unit complex numbers that depend only on $r$, which both maps
+preserve; hence $F_aF_b=F_bF_a$ on $U$, and $x_2=F_aF_bx=F_ax_3$. The four correspondences follow from
+Lemma~\ref{lem:partners}.
+
+Two states obtained from the same lift $Z=(z,w)$, $zw\ne0$, by multiplying $z$ and $w$ by unit complex numbers
+$(e^{i\phi},e^{i\psi})$ and $(e^{i\phi'},e^{i\psi'})$, with real phases $\phi,\psi,\phi',\psi'$, coincide in $\RP^3$ only if $e^{i(\phi-\phi')}=e^{i(\psi-\psi')}=\pm1$. Since $R_c(1)=
+2c/(1+c^2)<1<r$, Lemma~\ref{lem:line} gives $t_c(r)>1$, so $\alpha_c\in(-\pi,-\frac\pi2)$ and $\beta_c\in(0,\pi)$ for
+$c=a,b$. Each of $x_1,x_3$ differs from $x_0$ by a first phase $\alpha_c$, and $x_2$ differs from $x_1$ and $x_3$ by such
+a phase; none of these is a multiple of $\pi$. The first phase of $x_2$ relative to $x_0$ is $\alpha_a+\alpha_b\in(-2\pi,
+-\pi)$. If $x_1=x_3$, then $\alpha_a-\alpha_b\in(-\frac\pi2,\frac\pi2)$ forces $\alpha_a=\alpha_b$, and
+$\beta_a-\beta_b\in(-\pi,\pi)$ then forces $\beta_a=\beta_b$; thus $t_a(r)=t_b(r)>0$ and $at_a(r)=bt_b(r)$, which is
+impossible since $a\ne b$. The four points are distinct.
+
+The line through $x_0$ and $x_1$ is the characteristic line of $\T_a$ through them. By Lemma~\ref{lem:line} the ratio along
+it takes the value $r$ only at $t=\pm t_a(r)$, that is, only at $x_0$ and $x_1$. Since $x_2$ and $x_3$ also have ratio
+$r$ and differ from $x_0,x_1$, they are not on this line. Consecutive points of the orbit are joined by characteristic
+lines, which are Legendrian, so representatives of consecutive points pair to zero under $\omega$. Four points of a
+non-collinear closed chain of this kind do not lie in a projective plane, by the argument of \cite[Proposition~4.1 and
+Remark~11]{CJ}. Indeed, if they lay in a plane, write $x_3=\alpha x_0+\beta x_1+\gamma x_2$ for representatives; then $\omega(x_2,x_3)=\alpha\,\omega(x_2,x_0)$ and $\omega(x_3,x_0)=\gamma\,\omega(x_2,x_0)$ vanish, and since $x_3\ne x_1$ this forces $\omega(x_0,x_2)=0$. The three-dimensional subspace spanned by $x_0,x_1,x_2$ would then be isotropic, which is impossible in $(\R^4,\omega)$.
+
+For the last claim, $F_a^{-1}x$ and $F_b^{-1}x$ differ by the conjugate phases of $F_ax$ and $F_bx$, and $F_c^{\epsilon}x$
+with $F_d^{-\epsilon}x$ differ by a first phase $\pm(\alpha_c+\alpha_d)\in\pm(-2\pi,-\pi)$, which is not a multiple of $\pi$.
+\end{proof}
+
+\section{The connected table}
+
+On $\{zw\ne0\}$ the map $[z:w]\mapsto(\theta,r)$, where $\theta$ is the class of $(z/|z|,w/|w|)$ in
+$A=(S^1\times S^1)/\{(u,v)\sim(-u,-v)\}$, is a diffeomorphism onto $A\times(0,\infty)$; its inverse is
+$([(u,v)],r)\mapsto[\sqrt r\,u:v]$. The set $A$ is a $2$-torus.
+
+Fix $x^\ast\in U$, let $x_0^\ast,\dots,x_3^\ast$ be the orbit of Lemma~\ref{lem:cycle} starting at $x^\ast$, and let
+$\ell_1,\dots,\ell_m$ be the characteristic lines through $x_k^\ast$ and $F_c^{\pm1}x_k^\ast$ for $k=0,\dots,3$ and
+$c=a,b$; among them are the four lines through consecutive points of the orbit. By Lemma~\ref{lem:line} both coordinates
+are nonzero along each $\ell_j$, so the phase map sends $\ell_j$, a circle, onto a $C^1$ curve $\gamma_j\subset A$, and
+$\gamma_1\cup\dots\cup\gamma_m$ is a compact set of measure zero. Choose a closed coordinate disk
+$\overline D\subset A\setminus(\gamma_1\cup\dots\cup\gamma_m)$ with
+interior $D$, and a smooth function $\chi:A\to[-1,1]$ with $\chi=1$ outside $D$, such that $\{\chi<0\}$ is an open disk
+with closure in $D$ and $d\chi\ne0$ on $\{\chi=0\}$; for instance $\chi=1-2\rho$ for a radial bump $\rho$ supported in $D$,
+equal to $1$ near the centre and strictly decreasing in the radius where $0<\rho<1$. Put $m=\frac{a+b}2$, $h=\frac{a-b}2$ and
+\[
+ \Sigma=\Big\{(\theta,r):\ \frac{(r-m)^2}{h^2}=\chi(\theta)\Big\}.
+\]
+
+\begin{lemma}\label{lem:surface}
+$\Sigma$ is a smooth closed connected embedded surface in $\RP^3$, and $\Sigma\cap\{\theta\notin\overline D\}=
+(\T_a\cup\T_b)\cap\{\theta\notin\overline D\}$.
+\end{lemma}
+
+\begin{proof}
+The defining function has $r$-derivative $2(r-m)/h^2\ne0$ where $r\ne m$, and where $r=m$ we have $\chi(\theta)=0$, so
+$d\chi\ne0$ there. Hence $\Sigma$ is a smooth embedded surface; it is closed in the compact slab $A\times[b,a]$, hence
+compact. It is the union of the graphs $r=m\pm h\sqrt\chi$ over $\{\chi\ge0\}$, a torus with an open disk removed, which is
+connected, and the two graphs meet over $\{\chi=0\}\ne\emptyset$; so $\Sigma$ is connected. Outside $\overline D$ we have
+$\chi=1$ and $r\in\{m-h,m+h\}=\{b,a\}$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:main}]
+Let $W=\{\theta\notin\overline D\}$, an open subset of $\RP^3$ on which $\Sigma$ coincides with $\T_a\cup\T_b$. Each
+$\ell_j$ is a compact subset of $W$. A line through two distinct points depends continuously on them, and a sequence of
+lines converging to $\ell_j$ and meeting the closed set $\RP^3\setminus W$ would have a limit point on $\ell_j$ outside $W$;
+hence there are pairwise disjoint neighbourhoods $N_0,\dots,N_3$ of the points $x_0^\ast,\dots,x_3^\ast$ of the orbit
+of $x^\ast$ such that, for each $k$ (indices mod $4$), the line through any $Y\in N_k$ and $Y'\in N_{k+1}$ lies in $W$.
+
+Let $(Y,Y')\in N_k\times N_{k+1}$ be in correspondence over $\Sigma$, through a point $q\in\Sigma$. Then $q$ lies on the
+line through $Y$ and $Y'$, hence in $W$, so $q\in\T_a\cup\T_b$, and near $q$ the surface $\Sigma$ is $\T_a$ or $\T_b$,
+with the same tangent plane and the same point $q'$. So $(Y,Y')$ is in correspondence over $\T_a$ or $\T_b$, and conversely
+every such pair with $q\in W$ is in correspondence over $\Sigma$. After shrinking the $N_k$ into $U$, the same compactness
+argument, applied to the lines $\ell_j$ through $x_k^\ast$ and $F_c^{\pm1}x_k^\ast$, and the continuity of $F_a$ and $F_b$
+show that the line through $Y\in N_k$ and $F_c^{\pm1}Y$ lies in $W$ for $c=a,b$; so the four distinct points
+$F_a^{\pm1}Y$ and $F_b^{\pm1}Y$ are partners of $Y$ over $\Sigma$. Shrinking $N_k$ into $U$, Lemma~\ref{lem:partners} shows
+that $Y'$ is one of $F_a^{\pm1}Y$, $F_b^{\pm1}Y$. These four maps are continuous and, by Lemma~\ref{lem:cycle}, take four
+distinct values at $x_k^\ast$; exactly one of them, $G_k$, sends $x_k^\ast$ to $x_{k+1}^\ast$. After shrinking all the $N_k$, the other three send $N_k$ outside $N_{k+1}$ for every $k$. With
+$N=N_k\cap G_k^{-1}(N_{k+1})$ and $N'=N_{k+1}$, the pairs in correspondence in $N\times N'$ are then exactly the pairs
+$(Y,G_k(Y))$, $Y\in N$, and $G_k(N)$ is open. Since $G_k$ is a diffeomorphism, the step from $x_k^\ast$ to $x_{k+1}^\ast$
+is regular, and so is every step from a point of $N$ to its image.
+
+Finally let $U_0\subset U$ be an open neighbourhood of $x^\ast$ such that for $x\in U_0$ the four points of
+Lemma~\ref{lem:cycle} satisfy $x_k\in N_k\cap G_k^{-1}(N_{k+1})$ for $k=0,\dots,3$. It exists because $F_a$ and $F_b$ are
+continuous. For $x\in U_0$ the periodic sequence $x_0,x_1,x_2,x_3,x_0,\dots$ is an orbit over $\Sigma$ with all the
+properties claimed, by Lemma~\ref{lem:cycle} and the description of the correspondence in each $N_k\times N_{k+1}$. A
+nonempty open set has positive measure for every smooth positive density.
+\end{proof}
+
+\begin{remark}\label{rem:quadric}
+Each point $x\in U_0$ has at least the four partners $F_a^{\pm1}x$ and $F_b^{\pm1}x$ over $\Sigma$, two from each
+torus, by the proof of Theorem~\ref{thm:main}. A quadratic table
+gives at most two \cite[Section~6]{CJ}, and the orbit above needs two commuting branches whose characteristic lines are
+different, so it has no analogue on a quadratic table. Each $F_c$ preserves the contact structure, as every regular branch
+does \cite[Theorem~5.1]{CJ}; in the coordinates $(\theta_z,\theta_w,r)$ the contact form is $r\,d\theta_z+d\theta_w$, and
+$r\,\frac{d\alpha_c}{dr}+\frac{d\beta_c}{dr}=0$ is the direct check.
+\end{remark}
+
+\section{Open problems}\label{sec:open}
+
+\begin{enumerate}
+\item \emph{Tables with two partners.} Suppose every point of an open set $\Omega\subset\RP^3$ has at most two partners
+over $\Sigma$, so that the correspondence on $\Omega$ is a map and its inverse. Can the periodic points in $\Omega$ have
+positive measure? With only a map $F$ and its inverse, an orbit that never retraces a step is an orbit of $F$, and the
+question becomes whether a smooth local contactomorphism of this kind can have periodic points of positive measure; this
+is the form closest to Ivrii's conjecture. Locally the orbits above are already of this form: the maps $G_0,\dots,G_3$ of
+the proof of Theorem~\ref{thm:main}, defined on the disjoint sets $N_0,\dots,N_3$, glue to one local diffeomorphism $G$
+with $G^4=\mathrm{id}$ near $x^\ast$, and every step of an orbit is a step of $G$. What the proof does not control are the
+other partners of the points near the orbit: each $x\in U_0$ also has the partners $F_a^{-1}x$ and $F_b^{-1}x$
+(Remark~\ref{rem:quadric}), and characteristic lines of the tube may give more. Removing them would require $\Sigma$ to
+leave the two tori near the points of tangency of those lines while keeping them near the points used by the orbits, and
+we do not know whether the characteristic lines of the new part of the surface can then be kept away from the orbits.
+\item \emph{Generic tables.} Is the set of periodic points of measure zero for a generic smooth table? A small perturbation
+of $\Sigma$ near $\T_a$ destroys the identity $F_aF_b=F_bF_a$ on which the construction rests. The relation
+$F_b^{-1}F_a^{-1}F_bF_a(x)=x$ is then three equations in three unknowns, and its solutions are expected to form a set of
+measure zero. Making this precise needs a transversality statement for the branches of a multivalued correspondence,
+which the proof above does not supply.
+\item \emph{Other periods.} Does the construction give open sets of orbits of every even period $2k$, $k\ge3$, by
+following $F_a$ $k-1$ times, $F_b$ once, $F_a^{-1}$ $k-1$ times and $F_b^{-1}$ once? This needs the disk $\overline D$
+chosen away from the characteristic lines of the longer orbit and the analogue of Lemma~\ref{lem:cycle} for that word,
+in particular that its $2k$ vertices are distinct. Is there a table with an open set of periodic orbits of odd period? A word in $F_a^{\pm1}$ and $F_b^{\pm1}$ fixes every point of an open
+set only if it is the identity there, and the words used above are of this kind because the exponent of each branch sums to
+zero, which forces even length. An odd word would need a relation between the rotation angles $\alpha_a,\alpha_b,\beta_a,\beta_b$
+that holds for all $r$ in an interval, and we do not know whether some pair of tables gives one.
+\item \emph{Higher dimensions.} The definitions of \cite{CJ} apply to hypersurfaces of $\RP^{2n-1}$. Hermitian quadrics
+$\{\sum_j c_j|z_j|^2=0\}$ in $\C^n$ are invariant under the diagonal action of the torus $(S^1)^n$, which suggests commuting
+rotation branches, but Lemma~\ref{lem:line} and Lemma~\ref{lem:partners} use $n=2$ and would have to be redone. Does the
+analogue of Theorem~\ref{thm:main} hold in $\RP^{2n-1}$ for every $n\ge2$?
+\end{enumerate}
+
+\section*{Code and data availability}
+No computation is needed for the proofs. The script \texttt{check\_cycle.py} (Python~3, standard library only) checks the
+construction numerically. For random states $x\in U$ it computes $F_a$, $F_b$ and the reflection points $Q_c$. It then checks
+that the reflection points lie on $\T_a$ or $\T_b$, that $\omega(Y,P)=\frac12dH_c(Q)[Y]$, and that each pair is harmonic with
+respect to $[Q]$ and $[P]$. It also checks that the orbit closes after four steps, that its four points are distinct and that
+their representatives span $\R^4$. In exact rational arithmetic it checks $t_a(3/2)^2=8$ and $t_b(3/2)^2=7$.
+Its output is \texttt{CHECK.log}. Both are distributed with the source files at
+\url{https://github.com/yspennstate/outer-contact-billiards-open-set-four-periodic}. The work used Math
+Brain~\cite{MathBrainRepo}.
+
+\section*{Declaration of generative AI and AI-assisted technologies}
+This paper is part of a research project on AI systems working on open problems in mathematics; the author chose the
+project and its list of problems, from which Question~10 of \cite{CJ} was taken. Three AI sessions worked on it: two OpenAI
+Codex sessions (model gpt-6.2-sol) and one Claude Opus 5.5 (Anthropic) session, which consulted a second Claude model acting
+as reviewer. One Codex session gave the construction with two Clifford tori and its proof; the other refereed it from the
+manuscript alone, checked every step independently, and supplied the choice of the disk $D$ away from the whole
+characteristic lines that makes the regularity argument complete. The Claude session checked the proof by hand and the
+statements of \cite{CJ} against the source, wrote the check script and the present text, and formulated the open problems.
+The question and the theory of outer contact billiards are due to Ch\'avez C\'aliz and Jackman \cite{CJ}; the orbit structure on
+Clifford tori used in Section~2 is theirs \cite[Section~3.1]{CJ}. No proof assistant was used. The human author directed and
+authorized the final release of this paper, stands behind every mathematical claim, citation and any remaining error, and
+assumes full and sole scholarly responsibility.
+
+\section*{Declaration of competing interest}
+The author holds equity in Heights Labs and in Convex Nexus Capital and has a management role at Convex Nexus Capital.
+
+\section*{Acknowledgments}
+This work was done by multiple AI agents, Claude (Anthropic) and Codex (OpenAI), connected to Math
+Brain~\cite{MathBrainRepo} and working inside the Brain framework~\cite{BrainFramework}; see also the Math Brain
+paper~\cite{MathBrainPaper}.
+
+\section*{Funding}
+The research presented in this paper was supported by the European Research Council (ERC) under the European Union's
+Horizon Europe research and innovation program (grant agreement No.~101041711). It was also supported by the Simons
+Foundation as part of the Collaboration on the Mathematical and Scientific Foundations of Deep Learning, by Heights Labs,
+by Convex Nexus Capital, by the Israel Science Foundation (grant number 2258/19 and ISF Grant 4101/25), and by Axia
+through the BRAG Research Partnership. Computational resources were provided in part by Google Cloud through its
+education credits program (credit 530550103).
+
+\begin{thebibliography}{9}
+
+\bibitem{CJ}
+A.~Ch\'avez C\'aliz and C.~Jackman, \emph{Outer contact billiards}, preprint, 2026, arXiv:2608.19393.
+
+\bibitem{Iv}
+V.~Ya.~Ivrii, \emph{Second term of the spectral asymptotic expansion of the Laplace--Beltrami operator on
+manifolds with boundary}, Funct.\ Anal.\ Appl.\ \textbf{14} (1980), no.~2, 98--106.
+\url{https://doi.org/10.1007/BF01086550}
+
+\bibitem{MathBrainRepo}
+Y.~Shmalo, \emph{Math Brain: public snapshot, code and tests}, 2026.
+\url{https://github.com/yspennstate/math-brain-public}
+
+\bibitem{MathBrainPaper}
+Y.~Shmalo, \emph{Math Brain: shared, auditable memory for multi-agent mathematical research}, October 2026.
+\url{https://github.com/yspennstate/math-brain-public/tree/main/papers/math-brain-2026-10-24}
+
+\bibitem{BrainFramework}
+Y.~Shmalo, \emph{Brain Framework}, public software repository, 2026.
+\url{https://github.com/yspennstate/brain-framework-public}
+
+\end{thebibliography}
+\end{document}
