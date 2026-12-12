@@ -1,6 +1,10 @@
 # An open set of periodic orbits for an outer contact billiard
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25109180.svg)](https://doi.org/10.5281/zenodo.25109180)
+
 Yitzchak Shmalo
+
+Archived on Zenodo: https://doi.org/10.5281/zenodo.25109180
 
 ## Abstract
 
