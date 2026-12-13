@@ -6,6 +6,8 @@ Yitzchak Shmalo
 
 Archived on Zenodo: https://doi.org/10.5281/zenodo.25109180
 
+Current version on Zenodo: https://doi.org/10.5281/zenodo.25160168
+
 ## Abstract
 
 Outer contact billiards, introduced by Chávez Cáliz and Jackman, form a correspondence on real projective space
