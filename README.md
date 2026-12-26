@@ -21,6 +21,6 @@ rotation branches that commute.
 
 ## Files
 
-- `outer-contact-billiards-open-set-four-periodic.tex`, `outer-contact-billiards-open-set-four-periodic.pdf`: the paper.
+- `outer-contact-billiards-open-set-four-periodic.tex`, [`outer-contact-billiards-open-set-four-periodic.pdf`](outer-contact-billiards-open-set-four-periodic.pdf): the paper.
 - `check_cycle.py`: a numerical check of the construction (Python 3, standard library only); run `python check_cycle.py`.
 - `CHECK.log`: its output.
